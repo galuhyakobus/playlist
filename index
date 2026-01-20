@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FILM FAVORIT</title>
+</head>
+<body bgcolor="#F0FFFF">
+    <font face="verdana">
+        <h1 align="center">FILM FAVORITKU</h1>
+    </font>
+    <table border="5" cellpadding ="5" cellspacing="5" align="center">
+        <tr bgcolor="#00FA9A">
+            <th>NO</th>
+            <th width="300">JUDUL FILM</th>
+            <th>GENRE</th>
+            <th>TAHUN RILIS</th>
+            <th>SUTRADARA</th>
+            <th>RATING</th>
+            <th>POSTER</th>
+        </tr>
+        <tr>
+            <td align="center">01.</td>
+            <td>Harry Potter and the Sorcerer's Stone</td>
+            <td align="center">Fantasi</td>
+            <td align="center">2001</td>
+            <td align="center">Chris Columbus</td>
+            <td align="center">7.7/10</td>
+            <td align="center"><img src="Harry Potter.png" width="200" height="300"></td>
+        </tr>
+        <tr>
+            <td align="center">02.</td>
+            <td>(500) Days of Summer</td>
+            <td align="center">Drama</td>
+            <td align="center">2009</td>
+            <td align="center">Marc Webb</td>
+            <td align="center">7.6/10</td>
+            <td align="center"><img src="(500) Days of Summer.png" width="200" height="300"></td>
+        </tr>
+        <tr>
+            <td align="center">03.</td>
+            <td>The Intern</td>
+            <td align="center">Drama</td>
+            <td align="center">2015</td>
+            <td align="center">Nancy Meyers</td>
+            <td align="center">7.1/10</td>
+            <td align="center"><img src="The Intern.png" width="200" height="300"></td>
+        </tr>
+        <tr>
+            <td align="center">04.</td>
+            <td>The Lord of the Rings: The Fellowship of the Ring</td>
+            <td align="center">Fantasi</td>
+            <td align="center">2001</td>
+            <td align="center">Peter Jackson</td>
+            <td align="center">8.9/10</td>
+            <td align="center"><img src="The Lord of the Rings The Fellowship of the Ring.png" width="200" height="300"></td>
+        </tr>
+    </table>
+</body>
+</html>
